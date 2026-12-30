@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#07111f">
+<title>NEXORA RUN</title>
+
+<link rel="icon" href="logo.png" type="image/png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="game-container"></div>
+
+<div id="hud">
+  <div class="stat">SCORE <span id="score">0</span></div>
+  <div class="stat">COINS <span id="coins">0</span></div>
+  <div class="stat">BEST <span id="best">0</span></div>
+</div>
+
+<div id="menu" class="screen">
+  <img src="logo.png" class="game-logo" alt="NEXORA RUN">
+  <p class="tagline">NEXT GENERATION • 2027</p>
+  <div class="menu-card">
+    <h2 id="menu-title">READY TO RUN?</h2>
+    <p id="menu-description">RUN • JUMP • COLLECT • SURVIVE</p>
+    <button id="start-btn">START GAME</button>
+  </div>
+</div>
+
+<div id="pause-screen" class="screen hidden">
+  <h1>GAME PAUSED</h1>
+  <button id="resume-btn">RESUME</button>
+  <button id="restart-btn">RESTART</button>
+</div>
+
+<button id="pause-btn">Ⅱ</button>
+
+<div id="controls">
+  <button id="left-btn">◀</button>
+  <button id="jump-btn">⬆</button>
+  <button id="right-btn">▶</button>
+</div>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>
